@@ -21,14 +21,14 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="180.1518841977951" height="8" fill="#DA5B0B"/>
-                    <rect mask="url(#languages-bar)" x="180.1518841977951" y="0" width="119.39080458678629" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="299.5426887845814" y="0" width="37.129441205805556" height="8" fill="#dea584"/>
-                    <rect mask="url(#languages-bar)" x="336.67212999038696" y="0" width="30.954875668236348" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="367.6270056586233" y="0" width="26.30493196326089" height="8" fill="#663399"/>
-                    <rect mask="url(#languages-bar)" x="393.9319376218842" y="0" width="25.308052641624638" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="419.23999026350884" y="0" width="22.97561857264179" height="8" fill="#b07219"/>
-                    <rect mask="url(#languages-bar)" x="442.21560883615064" y="0" width="17.78439116384938" height="8" fill="#e34c26"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="179.58271042280506" height="8" fill="#DA5B0B"/>
+                    <rect mask="url(#languages-bar)" x="179.58271042280506" y="0" width="119.01360001161153" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="298.5963104344166" y="0" width="37.01213405518383" height="8" fill="#dea584"/>
+                    <rect mask="url(#languages-bar)" x="335.6084444896004" y="0" width="30.857076505508225" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="366.46552099510865" y="0" width="26.221823882026793" height="8" fill="#663399"/>
+                    <rect mask="url(#languages-bar)" x="392.68734487713544" y="0" width="25.228094111499775" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="417.91543898863523" y="0" width="24.356358041714444" height="8" fill="#b07219"/>
+                    <rect mask="url(#languages-bar)" x="442.27179703034966" y="0" width="17.728202969650347" height="8" fill="#e34c26"/>
                 </svg>
                 <div class="field center horizontal-wrap fill-width">
                     <div class="field center no-wrap language">
@@ -94,9 +94,9 @@
                             <div class="category column">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="50" height="50" class="gauge all">
                                     <circle class="gauge-base" r="53" cx="60" cy="60"/>
-                                    <circle class="gauge-arc" transform="rotate(-90 60 60)" r="53" cx="60" cy="60" stroke-dasharray="20.89014968614196 329"/>
+                                    <circle class="gauge-arc" transform="rotate(-90 60 60)" r="53" cx="60" cy="60" stroke-dasharray="20.885107410089308 329"/>
                                     <text x="60" y="50" dominant-baseline="central">263</text>
-                                    <text x="60" y="80" dominant-baseline="central" class="secondary">/4142</text>
+                                    <text x="60" y="80" dominant-baseline="central" class="secondary">/4143</text>
                                 </svg>
                                 <span class="title">All</span>
                             </div>
@@ -121,9 +121,9 @@
                             <div class="category column">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="50" height="50" class="gauge hard">
                                     <circle class="gauge-base" r="53" cx="60" cy="60"/>
-                                    <circle class="gauge-arc" transform="rotate(-90 60 60)" r="53" cx="60" cy="60" stroke-dasharray="12.173 329"/>
+                                    <circle class="gauge-arc" transform="rotate(-90 60 60)" r="53" cx="60" cy="60" stroke-dasharray="12.16083916083916 329"/>
                                     <text x="60" y="50" dominant-baseline="central">37</text>
-                                    <text x="60" y="80" dominant-baseline="central" class="secondary">/1000</text>
+                                    <text x="60" y="80" dominant-baseline="central" class="secondary">/1001</text>
                                 </svg>
                                 <span class="title">Hard</span>
                             </div>
